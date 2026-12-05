@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mommy 🌷</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <div id="loading" class="loading">
+    <div class="loading-flower">🌷</div>
+    <p>Preparing your surprise...</p>
+  </div>
+
+  <div id="scene-container"></div>
+
+  <div class="overlay" id="welcome">
+    <div class="welcome-content">
+      <div class="small-flower">🌷</div>
+      <p class="eyebrow">A SPECIAL SURPRISE FOR YOU</p>
+      <h1>For My Beautiful Mommy</h1>
+      <p class="subtitle">
+        Someone special deserves something beautiful.
+      </p>
+      <button id="revealButton">
+        Open Your Surprise <span>♡</span>
+      </button>
+      <p class="hint">Made with love, just for you.</p>
+    </div>
+  </div>
+
+  <div class="birthday-message" id="birthdayMessage">
+    <div class="message-card">
+      <div class="message-flower">🌷</div>
+      <p class="eyebrow">A LITTLE MESSAGE FOR YOU</p>
+      <h1>Happy Birthday,<br>Mommy! 💗</h1>
+      <div class="line"></div>
+      <p class="main-message">
+        Happy birthday po Mommy!
+        I hope you like it.
+      </p>
+      <p class="extra-message">
+        May your special day be filled with happiness,
+        love, and beautiful memories.
+        Thank you for everything. ❤️
+      </p>
+      <div class="signature">With love, always ♡</div>
+      <button id="replayButton">See the flowers again 🌷</button>
+    </div>
+  </div>
+
+  <div class="bottom-text" id="bottomText">
+    A garden of love, made especially for you.
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
